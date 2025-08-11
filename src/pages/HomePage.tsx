@@ -26,7 +26,7 @@ const HomePage = () => {
   }
 
   const handleResetBook = () => {
-    dispatch({ type: Types.RESET_BOOK })
+    dispatch({ type: Types.RESET_USER })
   }
 
   const handleNavigateToAbout = () => {

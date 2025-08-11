@@ -1,7 +1,7 @@
 import { PalmAnalyzeType } from '@/types';
 import { API_BASE_URL } from '../config';
 
-class PalmAnalyzeService {
+class AnalyzeService {
   // Submit Image to Python Backend
   palmDetect = async (image: string): Promise<PalmAnalyzeType> => {
     try {
@@ -31,6 +31,6 @@ class PalmAnalyzeService {
   }
 }
 
-const palmAnalyzeService = new PalmAnalyzeService();
+const analyzeService = new AnalyzeService();
 
-export default palmAnalyzeService;
+export default analyzeService;
